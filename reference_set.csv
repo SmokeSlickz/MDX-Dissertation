@@ -1,0 +1,15 @@
+input,expected
+Threat message,CL Art. 42
+Threat message,PDPL Art. 4
+Intimate image access,CL Art. 44
+Intimate image access,CL Art. 6
+Intimate image access,PDPL Art. 4
+Intimate image access,PDPL Art. 6
+Defamatory post,CL Art. 43
+Defamatory post,CL Art. 44
+Defamatory post,PDPL Art. 5
+Cloud login artefact,CL Art. 2
+Cloud login artefact,CL Art. 9
+Cloud login artefact,PDPL Art. 20
+Cloud login artefact,PDPL Art. 9
+VPN/DNS-leak artefact,CL Art. 10

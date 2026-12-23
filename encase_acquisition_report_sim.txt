@@ -1,0 +1,17 @@
+EnCase Forensic Acquisition Report (SYNTHETIC LAB DRY-RUN - NOT REAL EVIDENCE)
+Generated: 2026-12-23T21:44:00+04:00
+Case: CST4990 Fictional UAE Cyber Blackmail & Defamation Lab
+Note: Synthetic placeholder files generated for pipeline/hash verification only.
+----------------------------------------------------------------------------
+Item: Device 1 image (victim) (device1_victim_sim.bin)
+  MD5    : 5F27E8F675ACE1534DD7B8A6B5C67424
+  SHA-256: D9CB2576E085480B8BF482B5C3755B8D2AF86E12CF1B91D896639303C9578FE6
+  FTK Check: MATCH (verified in dry-run)
+Item: Device 2 image (perpetrator) (device2_perpetrator_sim.bin)
+  MD5    : ED487FCA853B1396EC215C12E7CA7233
+  SHA-256: 1A032CBE42E3C082FBD0106C08D54FBEE0FDC0583C77EC730D2CBB376F931E4F
+  FTK Check: MATCH (verified in dry-run)
+Item: Network capture (.pcapng) (lab_capture_sim.pcapng)
+  MD5    : 6F762EF0EF883AC2C3116D158C28A276
+  SHA-256: 3E6ACC6EF64E8D576F23B2D3FBFEF3FACC05ADDC395061517B67E84892EE80D0
+  FTK Check: MATCH (verified in dry-run)
